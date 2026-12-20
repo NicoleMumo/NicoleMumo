@@ -9,8 +9,6 @@
  
 Computer Science student at **Strathmore University, Nairobi** (Class of 2027, all coursework completed). I build software for real local needs (agriculture, services, housing, onboarding), and I work across **full-stack development**, **AI/ML**, **cloud and DevOps**, and **application security**. I want to own the full path: build, deploy, secure, maintain.
  
-**Open to roles** in full-stack, AI/ML, cloud/DevOps and application security.
- 
 | | |
 |---|---|
 | **Contact** | [nicolemumo3@gmail.com](mailto:nicolemumo3@gmail.com) |
