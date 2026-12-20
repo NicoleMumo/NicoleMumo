@@ -4,33 +4,33 @@
 <p align="center">
 <img alt="Typing animation" src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3500&pause=1000&color=FF0080&center=true&vCenter=true&width=850&lines=Computer+Science+at+Strathmore+University;Building+Full-Stack+Applications;Building+AI+and+Machine+Learning+Systems;Deploying+and+Automating+in+the+Cloud;Finding+and+Fixing+Application+Security+Flaws&v=2"/>
 </p>
-
+ 
 ## About
-
+ 
 Computer Science student at **Strathmore University, Nairobi** (Class of 2027, all coursework completed). I build software for real local needs (agriculture, services, housing, onboarding), and I work across **full-stack development**, **AI/ML**, **cloud and DevOps**, and **application security**. I want to own the full path: build, deploy, secure, maintain.
-
-**Open to remote junior roles** in full-stack, AI/ML, cloud/DevOps and application security.
-
+ 
+**Open to roles** in full-stack, AI/ML, cloud/DevOps and application security.
+ 
 | | |
 |---|---|
 | **Contact** | [nicolemumo3@gmail.com](mailto:nicolemumo3@gmail.com) |
 <!-- Add your LinkedIn as a new row above, for example: | **LinkedIn** | [linkedin.com/in/your-name](https://linkedin.com/in/your-name) | -->
-
+ 
 ---
-
+ 
 ## Focus
-
+ 
 | Area | What I'm working on | Status |
 |---|---|---|
 | **Full-Stack** | React, Next.js, Node.js, TypeScript, SQL: frontends, APIs, auth, databases | Built, [see projects](#projects) |
 | **AI/ML** | Python, Transformers, LSTM, decision trees, TensorFlow/TFLite, scikit-learn: training, evaluation, deployment | Built, [see projects](#projects) |
 | **Cloud and DevOps** | CI/CD, Docker, Linux, deployment on AWS and Azure | Worked with AWS and Azure; deepening containers and CI/CD |
 | **Application Security** | Secure auth, input validation, least privilege, secrets management, finding and fixing app weaknesses | Applied across my projects; building more depth |
-
+ 
 ---
-
+ 
 ## Projects
-
+ 
 | Area | Project | What it does | Stack |
 |---|---|---|---|
 | AI/ML | [**Sales Onboarding Guidance System**](https://github.com/NicoleMumo/SALES-ONBOARDING-GUIDANCE-SYSTEM-AI-) | AI assistant that guides sales agents through customer onboarding step by step | Python, Transformers |
@@ -40,11 +40,11 @@ Computer Science student at **Strathmore University, Nairobi** (Class of 2027, a
 | Full-stack | [**Kazi Road Marketplace**](https://github.com/NicoleMumo/KAZI-ROAD-SERVICE-MARKETPLACE) | Prototype marketplace for local service providers | Next.js, TypeScript, Tailwind CSS |
 | IoT | [**Agriculture IoT**](https://github.com/NicoleMumo/AGRICULTURE-IOT-PROJECT) | Sensor-based smart farming with irrigation decision support | ESP32, MQTT, PHP, MySQL |
 | Web | [**Mini Cinema**](https://github.com/IS-PROJECT-2026/mini-cinema-169979) | Watch synchronised YouTube videos with friends ([Live demo](https://is-project-2026.github.io/mini-cinema-169979/)) | JavaScript, Firebase |
-
+ 
 ---
-
+ 
 ## Tech Stack
-
+ 
 | Area | Technologies |
 |---|---|
 | Languages | ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) |
@@ -54,17 +54,17 @@ Computer Science student at **Strathmore University, Nairobi** (Class of 2027, a
 | Mobile | ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white) ![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white) |
 | IoT | ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white) ![MQTT](https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=mqtt&logoColor=white) ![HiveMQ](https://img.shields.io/badge/HiveMQ-FFC000?style=for-the-badge&logoColor=black) |
 | Payments | ![M-Pesa](https://img.shields.io/badge/M--Pesa-4CAF50?style=for-the-badge) ![Pesapal](https://img.shields.io/badge/Pesapal-0072BC?style=for-the-badge) |
-
+ 
 ---
-
+ 
 ## Exploring
-
+ 
 Robotics · Computer vision · Bioinformatics · Brain–computer interfaces (curiosities, not specialisations)
-
+ 
 ---
-
+ 
 ## GitHub Stats
-
+ 
 <p align="center">
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=NicoleMumo&show_icons=true&bg_color=0F0A24&title_color=FF0080&text_color=65DEF1&icon_color=FF8C00&hide_border=true&include_all_commits=true&cache_bust=2"/>
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NicoleMumo&layout=compact&bg_color=0F0A24&title_color=FF0080&text_color=65DEF1&hide_border=true&cache_bust=2"/>
@@ -75,7 +75,8 @@ Robotics · Computer vision · Bioinformatics · Brain–computer interfaces (cu
 <p align="center">
 <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/NicoleMumo/NicoleMumo/output/github-contribution-grid-snake-dark.svg"/>
 </p>
-
+ 
 <p align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF0080,50:FF8C00,100:63BDE0&height=120&section=footer"/>
 </p>
+ 
