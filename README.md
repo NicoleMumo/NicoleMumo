@@ -1,16 +1,21 @@
 <p align="center">
-<img alt="Nicole Mumo - Full-Stack, AI/ML, Cloud and Application Security" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF0080,28:2A0A3D,72:2A0A3D,100:FF8C00&height=220&section=header&text=Nicole%20Mumo&fontSize=45&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20%7C%20AI%2FML%20%7C%20Cloud%20%7C%20AppSec&descAlignY=60&descColor=FFD289&v=2"/>
+<img alt="Nicole Mumo - Security, Cloud, AI/ML and Full-Stack" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF0080,28:2A0A3D,72:2A0A3D,100:FF8C00&height=220&section=header&text=Nicole%20Mumo&fontSize=45&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Security%20%7C%20Cloud%20%7C%20AI%2FML%20%7C%20Full-Stack&descAlignY=60&descColor=FFD289&v=2"/>
 </p>
 <p align="center">
-<img alt="Typing animation" src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3500&pause=1000&color=FF0080&center=true&vCenter=true&width=850&lines=Computer+Science+at+Strathmore+University;Building+Full-Stack+Applications;Building+AI+and+Machine+Learning+Systems;Deploying+and+Automating+in+the+Cloud;Finding+and+Fixing+Application+Security+Flaws&v=2"/>
+<img alt="Typing animation" src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3500&pause=1000&color=FF0080&center=true&vCenter=true&width=850&lines=I+like+finding+out+how+things+break;Finding+and+Fixing+Application+Security+Flaws;Deploying+and+Automating+in+the+Cloud;Building+AI+and+Machine+Learning+Systems;Building+Full-Stack+Applications&v=2"/>
 </p>
 
 ## About
 
-Computer Science student at **Strathmore University, Nairobi** (Class of 2027, all coursework completed). I build software for real local needs (agriculture, services, housing, onboarding), and I work across **full-stack development**, **AI/ML**, **cloud and DevOps**, and **application security**. I want to own the full path: build, deploy, secure, maintain.
+**I like finding out how things break.** So I built my own Wazuh lab to watch a Linux machine for weak spots, and ran Ophcrack to see how quickly weak passwords fall.
+
+I like building too: a marketplace where farmers sell straight to buyers, and an AI assistant that guides sales agents without reading client data.
+
+Computer Science student at **Strathmore University, Nairobi** (coursework complete, graduating 2027). Looking for a **security**, **cloud/DevOps** or **Python/AI** role where I can do more of both.
 
 | | |
 |---|---|
+| **Portfolio** | [nicolemumo.github.io](https://nicolemumo.github.io/) |
 | **Contact** | [nicolemumo3@gmail.com](mailto:nicolemumo3@gmail.com) |
 <!-- Add your LinkedIn as a new row above, for example: | **LinkedIn** | [linkedin.com/in/your-name](https://linkedin.com/in/your-name) | -->
 
@@ -20,10 +25,10 @@ Computer Science student at **Strathmore University, Nairobi** (Class of 2027, a
 
 | Area | What I'm working on | Status |
 |---|---|---|
-| **Full-Stack** | React, Next.js, Node.js, TypeScript, SQL: frontends, APIs, auth, databases | Built, [see projects](#projects) |
-| **AI/ML** | Python, Transformers, LSTM, decision trees, TensorFlow/TFLite, scikit-learn: training, evaluation, deployment | Built, [see projects](#projects) |
-| **Cloud and DevOps** | CI/CD, Docker, Linux, deployment on AWS and Azure | Worked with AWS and Azure; deepening containers and CI/CD |
 | **Application Security** | Secure auth, input validation, least privilege, secrets management, finding and fixing app weaknesses | Applied across my projects; building more depth |
+| **Cloud and DevOps** | CI/CD, Docker, Linux, deployment on AWS and Azure | Worked with AWS and Azure; deepening containers and CI/CD |
+| **AI/ML** | Python, Transformers, LSTM, decision trees, TensorFlow/TFLite, scikit-learn: training, evaluation, deployment | Built, [see projects](#projects) |
+| **Full-Stack** | React, Next.js, Node.js, TypeScript, SQL: frontends, APIs, auth, databases | Built, [see projects](#projects) |
 
 ---
 
@@ -31,13 +36,12 @@ Computer Science student at **Strathmore University, Nairobi** (Class of 2027, a
 
 | Area | Project | What it does | Stack |
 |---|---|---|---|
-| AI/ML | [**Sales Onboarding Guidance System**](https://github.com/NicoleMumo/SALES-ONBOARDING-GUIDANCE-SYSTEM-AI-) | AI assistant that guides sales agents through customer onboarding step by step | Python, Transformers |
-| Android | [**Farm Direct Mobile**](https://github.com/NicoleMumo/FARM-DIRECT-MOBILE-APP) | Marketplace connecting farmers directly with consumers | Kotlin, Jetpack Compose, Firebase |
-| Full-stack | [**Farm Direct Website**](https://github.com/NicoleMumo/FARM-DIRECT-ECOMMERCE-WEBSITE) | Online farm shop with payments | React, Node.js, PHP, MySQL |
-| Backend | [**Real Estate Management System**](https://github.com/NicoleMumo/Real-Estate-Management-System) | Property management platform with M-Pesa integration | PHP, MySQL |
-| Full-stack | [**Kazi Road Marketplace**](https://github.com/NicoleMumo/KAZI-ROAD-SERVICE-MARKETPLACE) | Prototype marketplace for local service providers | Next.js, TypeScript, Tailwind CSS |
-| IoT | [**Agriculture IoT**](https://github.com/NicoleMumo/AGRICULTURE-IOT-PROJECT) | Sensor-based smart farming with irrigation decision support | ESP32, MQTT, PHP, MySQL |
-| Web | [**Mini Cinema**](https://github.com/IS-PROJECT-2026/mini-cinema-169979) | Watch synchronised YouTube videos with friends ([Live demo](https://is-project-2026.github.io/mini-cinema-169979/)) | JavaScript, Firebase |
+| AI/ML | [**Sales Onboarding AI**](https://github.com/NicoleMumo/SALES-ONBOARDING-GUIDANCE-SYSTEM-AI-) | Helps sales agents onboard customers the same way every time, suggesting the next step from events around each entry, not the client data itself | Python, Transformers, GitHub Actions |
+| Full-stack and Android | [**Farm Direct**](https://github.com/NicoleMumo/FARM-DIRECT-MOBILE-APP) (mobile code) | Lets farmers sell straight to consumers, with farmer, buyer and admin portals, Pesapal checkout and an Android app; web app moved to an Azure Ubuntu server over SSH | React, Node.js, PostgreSQL, Kotlin |
+| IoT | [**Smart Farming IoT**](https://github.com/NicoleMumo/AGRICULTURE-IOT-PROJECT) | Reads field sensors to help a farmer decide when to irrigate | ESP32, MQTT, PHP |
+| Backend | [**Real Estate System**](https://github.com/NicoleMumo/Real-Estate-Management-System) | Property listings and bookings with M-Pesa STK Push (sandbox), email alerts, support tickets and secure uploads | PHP, MySQL, M-Pesa |
+| Web | [**Mini Cinema**](https://github.com/IS-PROJECT-2026/mini-cinema-169979) ([live demo](https://is-project-2026.github.io/mini-cinema-169979/)) | Friends watch the same YouTube video in sync from different places | JavaScript, Firebase, GitHub Pages |
+| Full-stack | [**Kazi Road**](https://github.com/NicoleMumo/KAZI-ROAD-SERVICE-MARKETPLACE) | Prototype connecting people who need a job done with local service providers | Next.js, TypeScript, Tailwind CSS |
 
 ---
 
