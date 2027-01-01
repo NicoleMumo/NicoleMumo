@@ -17,7 +17,7 @@ Computer Science student at **Strathmore University, Nairobi** (coursework compl
 |---|---|
 | **Portfolio** | [nicolemumo.github.io](https://nicolemumo.github.io/) |
 | **Contact** | [nicolemumo3@gmail.com](mailto:nicolemumo3@gmail.com) |
-<!-- Add your LinkedIn as a new row above, for example: | **LinkedIn** | [linkedin.com/in/your-name](https://linkedin.com/in/your-name) | -->
+| **LinkedIn** | [linkedin.com/in/nicole-mumo-94b12029a](https://www.linkedin.com/in/nicole-mumo-94b12029a/) |
 
 ---
 
