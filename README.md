@@ -7,11 +7,7 @@
 
 ## About
 
-**I like finding out how things break.** So I built my own Wazuh lab to watch a Linux machine for weak spots, and ran Ophcrack to see how quickly weak passwords fall.
-
-I like building too: a marketplace where farmers sell straight to buyers, and an AI assistant that guides sales agents without reading client data.
-
-Computer Science student at **Strathmore University, Nairobi** (coursework complete, graduating 2027). Looking for a **security**, **cloud/DevOps** or **Python/AI** role where I can do more of both.
+Building in the cloud, automating the boring parts and watching for what could go wrong. CS at Strathmore, class of 2027.
 
 | | |
 |---|---|
