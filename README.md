@@ -1,5 +1,5 @@
 <p align="center">
-<img alt="Nicole Mumo - Cloud and DevOps, Security, AI/ML and Full-Stack" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF0080,28:2A0A3D,72:2A0A3D,100:FF8C00&height=220&section=header&text=Nicole%20Mumo&fontSize=45&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Cloud%20%26%20DevOps%20%7C%20Security%20%7C%20AI%2FML%20%7C%20Full-Stack&descAlignY=60&descColor=FFD289&v=2"/>
+<img alt="Nicole Mumo - Cloud and DevOps, Security, AI/ML and Full-Stack" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF0080,28:2A0A3D,72:2A0A3D,100:FF8C00&height=220&section=header&text=Nicole%20Mumo&fontSize=45&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Cloud%20and%20DevOps%20%7C%20Security%20%7C%20AI%2FML%20%7C%20Full-Stack&descAlignY=60&descColor=FFD289&v=2"/>
 </p>
 <p align="center">
 <img alt="Typing animation" src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3500&pause=1000&color=FF0080&center=true&vCenter=true&width=850&lines=Deploying+and+Automating+in+the+Cloud;Finding+and+Fixing+Application+Security+Flaws;Building+AI+and+Machine+Learning+Systems;Building+Full-Stack+Applications&v=2"/>
