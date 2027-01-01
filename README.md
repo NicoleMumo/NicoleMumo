@@ -1,8 +1,8 @@
 <p align="center">
-<img alt="Nicole Mumo - Security, Cloud, AI/ML and Full-Stack" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF0080,28:2A0A3D,72:2A0A3D,100:FF8C00&height=220&section=header&text=Nicole%20Mumo&fontSize=45&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Security%20%7C%20Cloud%20%7C%20AI%2FML%20%7C%20Full-Stack&descAlignY=60&descColor=FFD289&v=2"/>
+<img alt="Nicole Mumo - Cloud and DevOps, Security, AI/ML and Full-Stack" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF0080,28:2A0A3D,72:2A0A3D,100:FF8C00&height=220&section=header&text=Nicole%20Mumo&fontSize=45&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Cloud%20%26%20DevOps%20%7C%20Security%20%7C%20AI%2FML%20%7C%20Full-Stack&descAlignY=60&descColor=FFD289&v=2"/>
 </p>
 <p align="center">
-<img alt="Typing animation" src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3500&pause=1000&color=FF0080&center=true&vCenter=true&width=850&lines=I+like+finding+out+how+things+break;Finding+and+Fixing+Application+Security+Flaws;Deploying+and+Automating+in+the+Cloud;Building+AI+and+Machine+Learning+Systems;Building+Full-Stack+Applications&v=2"/>
+<img alt="Typing animation" src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3500&pause=1000&color=FF0080&center=true&vCenter=true&width=850&lines=Deploying+and+Automating+in+the+Cloud;Finding+and+Fixing+Application+Security+Flaws;Building+AI+and+Machine+Learning+Systems;Building+Full-Stack+Applications&v=2"/>
 </p>
 
 ## About
@@ -21,8 +21,8 @@ Building in the cloud, automating the boring parts and watching for what could g
 
 | Area | What I'm working on | Status |
 |---|---|---|
-| **Application Security** | Secure auth, input validation, least privilege, secrets management, finding and fixing app weaknesses | Applied across my projects; building more depth |
 | **Cloud and DevOps** | CI/CD, Docker, Linux, deployment on AWS and Azure | Worked with AWS and Azure; deepening containers and CI/CD |
+| **Application Security** | Secure auth, input validation, least privilege, secrets management, finding and fixing app weaknesses | Applied across my projects; building more depth |
 | **AI/ML** | Python, Transformers, LSTM, decision trees, TensorFlow/TFLite, scikit-learn: training, evaluation, deployment | Built, [see projects](#projects) |
 | **Full-Stack** | React, Next.js, Node.js, TypeScript, SQL: frontends, APIs, auth, databases | Built, [see projects](#projects) |
 
