@@ -7,7 +7,7 @@
 
 ## About
 
-Building in the cloud, automating the boring parts and watching for what could go wrong. CS at Strathmore, class of 2027.
+Building in the cloud, automating the boring parts and watching for what could go wrong. BSc Informatics and Computer Science at Strathmore University, class of 2027.
 
 | | |
 |---|---|
