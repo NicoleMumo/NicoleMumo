@@ -32,7 +32,7 @@ Building in the cloud, automating the boring parts and watching for what could g
 
 | Area | Project | What it does | Stack |
 |---|---|---|---|
-| AI/ML | [**Sales Onboarding AI**](https://github.com/NicoleMumo/SALES-ONBOARDING-GUIDANCE-SYSTEM-AI-) | Helps sales agents onboard customers the same way every time, suggesting the next step from events around each entry, not the client data itself | Python, Transformers, GitHub Actions |
+| Android and AI | [**SalesMesh**](https://github.com/NicoleMumo/SALES-ONBOARDING-GUIDANCE-SYSTEM-AI-) | An Android app that helps field sales agents onboard customers the same way every time. An on-device model suggests the next question. Research prototype, tested on simulated data. | Kotlin, Jetpack Compose, Firebase, TensorFlow Lite |
 | Full-stack and Android | [**Farm Direct**](https://github.com/NicoleMumo/FARM-DIRECT-MOBILE-APP) (mobile code) | Lets farmers sell straight to consumers, with farmer, buyer and admin portals, Pesapal checkout and an Android app; web app moved to an Azure Ubuntu server over SSH | React, Node.js, PostgreSQL, Kotlin |
 | IoT | [**Smart Farming IoT**](https://github.com/NicoleMumo/AGRICULTURE-IOT-PROJECT) | Reads field sensors to help a farmer decide when to irrigate | ESP32, MQTT, PHP |
 | Backend | [**Real Estate System**](https://github.com/NicoleMumo/Real-Estate-Management-System) | Property listings and bookings with M-Pesa STK Push (sandbox), email alerts, support tickets and secure uploads | PHP, MySQL, M-Pesa |
